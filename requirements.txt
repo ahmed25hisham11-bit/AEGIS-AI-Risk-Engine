@@ -1,0 +1,11 @@
+# AEGIS AI Risk Engine — Python Dependencies
+
+# ── Deep Learning Core ────────────────────────
+torch>=2.0.0           # PyTorch — LSTM, MLP, Transformer
+numpy>=1.21.0          # Numerical computing
+
+# ── Machine Learning ──────────────────────────
+scikit-learn>=1.0.0    # Preprocessing, metrics, train/val split
+
+# ── Terminal Output ───────────────────────────
+colorama>=0.4.6        # Colored terminal output (Windows compatible)

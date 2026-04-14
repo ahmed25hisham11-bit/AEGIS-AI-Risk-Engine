@@ -1,0 +1,55 @@
+# ─────────────────────────────────────────────
+# AEGIS-AI-Risk-Engine — .gitignore
+# ─────────────────────────────────────────────
+
+# ── Trained Model Files ───────────────────────
+*.pt
+*.pth
+*.pkl
+*.h5
+*.ckpt
+checkpoints/
+!checkpoints/.gitkeep
+
+# ── Large Data Files ──────────────────────────
+*.json
+!models/README.md
+data/
+!data/.gitkeep
+
+# ── Python Cache ──────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.mypy_cache/
+
+# ── Virtual Environments ──────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── IDE / Editor ──────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs & Output ─────────────────────────────
+*.log
+output/
+*.txt
+!requirements*.txt
+
+# ── Jupyter Notebooks ─────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Build ─────────────────────────────────────
+dist/
+build/
+*.egg-info/
